@@ -1,5 +1,7 @@
 # Sogent Mail Bridge MCP
 
+**Sogent project:** [sogent.az](https://sogent.az/en/) · [MCP integrations](https://sogent.az/en/integrations/mcp/) · [Documentation](https://docs.sogent.az/)
+
 **An owner-controlled bridge between business mailboxes and AI agents.**
 
 One interface for IMAP, SMTP and Zoho Mail REST API. Built in .NET 10 with MailKit and the Model Context Protocol (MCP) SDK. Designed for small teams that want agents to work with existing business email without handing them unrestricted mailbox passwords.
